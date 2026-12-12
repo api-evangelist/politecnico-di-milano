@@ -86,6 +86,12 @@ Everything profiled for Politecnico di Milano is published on APIs.io rather tha
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Politecnico di Milano Agentic Access](https://apis.io/agentic-access/politecnico-di-milano/politecnico-di-milano-agentic-access/)
+
 #### JSON Schema (2)
 
 The data models the API reads and writes.
@@ -104,44 +110,45 @@ Linked-data contexts for the provider's vocabulary.
 
 Example requests and responses.
 
-- [Politecnico Di Milano Opendata Course Catalog](https://apis.io/examples/politecnico-di-milano/politecnico-di-milano-opendata-course-catalog/)
+- [Politecnico di Milano Opendata Course Catalog](https://apis.io/examples/politecnico-di-milano/politecnico-di-milano-opendata-course-catalog/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
+- [Politecnico di Milano API Rules](https://apis.io/rules/politecnico-di-milano/politecnico-di-milano-rules/)
 - [Politecnico di Milano API Rules](https://apis.io/rules/politecnico-di-milano/politecnico-di-milano-spectral-ruleset/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Politecnico Di Milano Authentication](https://apis.io/security/politecnico-di-milano/politecnico-di-milano-authentication/)
-- [Politecnico Di Milano Domain Security](https://apis.io/security/politecnico-di-milano/politecnico-di-milano-domain-security/)
+- [Politecnico di Milano Authentication](https://apis.io/security/politecnico-di-milano/politecnico-di-milano-authentication/)
+- [Politecnico di Milano Domain Security](https://apis.io/security/politecnico-di-milano/politecnico-di-milano-domain-security/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Politecnico Di Milano Scopes](https://apis.io/scopes/politecnico-di-milano/politecnico-di-milano-scopes/)
+- [Politecnico di Milano Scopes](https://apis.io/scopes/politecnico-di-milano/politecnico-di-milano-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Politecnico Di Milano Plans Pricing](https://apis.io/plans/politecnico-di-milano/politecnico-di-milano-plans-pricing/)
+- [Politecnico di Milano Plans Pricing](https://apis.io/plans/politecnico-di-milano/politecnico-di-milano-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Politecnico Di Milano Rate Limits](https://apis.io/rate-limits/politecnico-di-milano/politecnico-di-milano-rate-limits/)
+- [Politecnico di Milano Rate Limits](https://apis.io/rate-limits/politecnico-di-milano/politecnico-di-milano-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Politecnico Di Milano Finops](https://apis.io/finops/politecnico-di-milano/politecnico-di-milano-finops/)
+- [Politecnico di Milano Finops](https://apis.io/finops/politecnico-di-milano/politecnico-di-milano-finops/)
 
 ## Where to find this API
 
@@ -154,18 +161,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 27.8** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 28.1** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.4 |
-| Contract quality | 24.4 |
+| Contract quality | 27.0 |
 | Contract governance | 26.5 |
-| Operational transparency | 5.3 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 28.6 |
-| Access clarity | 15.8 |
+| Access clarity | 19.1 |
 
-**Agent readiness 24.5** — agent-aware
+**Agent readiness 25.7** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -188,8 +195,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 30.4** — Education & Research
+**Regulatory alignment 24.5** — Education & Research
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/politecnico-di-milano/](https://apis.io/providers/politecnico-di-milano/).
 
