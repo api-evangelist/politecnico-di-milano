@@ -155,6 +155,8 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.polimi.it/en/)
+- [Documentation](https://docs.cloud.garr.it/)
+- [Getting started](https://docs.cloud.garr.it/compute/quick-vdc/)
 - [Support](https://www.polimi.it/en/the-politecnico/contacts)
 - [Blog](https://www.polimi.it/en/the-politecnico/news)
 - [Privacy policy](https://www.polimi.it/en/the-politecnico/communication/privacy)
